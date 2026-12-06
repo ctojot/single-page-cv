@@ -10,9 +10,10 @@ Alternatively, serve it locally with Python 3. From the project directory:
 python3 -m http.server 8000
 ```
 
-Open **http://localhost:8000** in your browser.
+Open **<http://localhost:8000>** in your browser.
 
 To stop the server, press `Ctrl+C` in the terminal.
 
 ### Project URL
-https://roadmap.sh/projects/single-page-cv
+
+<https://roadmap.sh/projects/single-page-cv>
